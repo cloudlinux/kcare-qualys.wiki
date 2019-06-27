@@ -1,6 +1,6 @@
 You need `pip` to be installed
 
-Download current release https://github.com/cloudlinux/kcare-qualys/releases/download/v0.1.4/kcare_qualys-0.1.4-py2.py3-none-any.whl
+Download current release https://github.com/cloudlinux/kcare-qualys/releases/download/v0.1.4/kcare_qualys-0.1.9-py2.py3-none-any.whl
 
 Install it
 ```
