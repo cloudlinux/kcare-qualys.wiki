@@ -37,4 +37,8 @@ or
 $ cat report.csv | kcare-qualys -c qualys.conf patch > patched_report.csv
 ```
 
- patched_report.csv 
+Also, you may want to get more detail about which records in a report was affected. In this case, you could use `--verbose` flag like
+
+```
+$ kcare-qualys --verbose patch report.csv > patched_report.csv
+```
